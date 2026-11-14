@@ -1,6 +1,10 @@
 # PKD–RCC multi-layer integrative study: analysis code
 
-Code and per-analysis outputs for the manuscript *"Germline exclusion and somatic convergence in ADPKD-associated renal cell carcinoma"*.
+Code and per-analysis outputs for the research note *"Mendelian randomization and multi-omics analyses of ADPKD-associated renal cell carcinoma"* (earlier full-length version: *"Germline exclusion and somatic convergence in ADPKD-associated renal cell carcinoma"*).
+
+**Archived version (OSF):** https://doi.org/10.17605/OSF.IO/4F9C3
+
+**License:** MIT (see `LICENSE`). If you use this code, please cite the OSF archive.
 
 ## Repository layout
 
@@ -43,7 +47,10 @@ Code and per-analysis outputs for the manuscript *"Germline exclusion and somati
 | Renal cancer outcome | FinnGen R5 | finn-b-C3_KIDNEY_NOTRENALPELVIS_EXALLC (971 cases / 174,006 controls) |
 | TCGA-KIRC expression | UCSC Xena | TCGA.KIRC.sampleMap / GDC (533 tumours / 72 normal) |
 | ADPKD cyst RNA-seq | GEO | GSE289843 |
-| Whole-blood cis-eQTL | eQTLGen consortium | cis-eQTLs full 2018-09-05 |
+| Whole-blood cis-eQTL | eQTLGen consortium | cis-eQTLs full 2018-09-05 (Vosa et al., Nat Genet 2021) |
+| Kidney-cortex cis-eQTL | GTEx v8 | https://gtexportal.org/home/datasets (GTEx Consortium, Science 2020) |
+| BMI positive-control GWAS | IEU OpenGWAS | ieu-a-974 |
+| CPTAC-CCRCC proteogenomics | LinkedOmics | https://www.linkedomics.org/data_download/CPTAC-CCRCC/ (110 tumours / 84 adjacent normals at protein level; 110 / 75 at RNA level; Vasaikar et al., NAR 2018) |
 
 ## Methods notes
 
@@ -85,3 +92,26 @@ MIT
 ## Outputs
 
 Script outputs (e.g., S5_sensitivity.tsv) are generated on execution; precomputed result files are provided under results/.
+
+## Reproducing the main figure
+
+`figures/plot_cptac_validation.py` regenerates the CPTAC-CCRCC validation figure (research-note Figure 2)
+directly from `results/S13_cptac_validation.tsv` and `results/S13b_mutation_expression.tsv`:
+
+```bash
+python figures/plot_cptac_validation.py
+```
+
+Output: `figures/Figure2_CPTAC_validation.png` (300 dpi). Panel A: tumour-vs-normal protein and RNA log2
+fold changes for the key panel genes; Panel B: own-gene protein abundance in mutation carriers versus
+wild-type tumours for BAP1, SETD2 and PBRM1, with Benjamini-Hochberg FDR values.
+
+## Figure / table map (research-note version)
+
+| Item | Content | Source |
+|---|---|---|
+| Figure 1 | Four-layer study design | design schematic |
+| Table 1 | Clinical-layer MR estimates | `RERUN_*`, `Supplementary_Code_MR_final.R` |
+| Figure 2 | CPTAC-CCRCC independent validation | `transcriptome/05_cptac_validation.py`, `figures/plot_cptac_validation.py` |
+| Fig. S1-S8 | TCGA / ADPKD / eQTL figures | `transcriptome/01-04_*.py` |
+| Table S13, S13b | CPTAC validation results | `results/` |

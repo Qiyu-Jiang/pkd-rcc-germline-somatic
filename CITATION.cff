@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the OSF archive."
+title: "PKD-RCC multi-layer integrative study: analysis code"
+authors:
+  - family-names: Jiang
+    given-names: Qiyu
+  - family-names: Zhang
+    given-names: Qiang
+  - family-names: Wang
+    given-names: Yingna
+  - family-names: Kong
+    given-names: Aoran
+doi: 10.17605/OSF.IO/4F9C3
+license: MIT
+type: software
