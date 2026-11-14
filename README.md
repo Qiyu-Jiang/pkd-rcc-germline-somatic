@@ -49,7 +49,7 @@ Code and per-analysis outputs for the research note *"Mendelian randomization an
 | ADPKD cyst RNA-seq | GEO | GSE289843 |
 | Whole-blood cis-eQTL | eQTLGen consortium | cis-eQTLs full 2018-09-05 (Vosa et al., Nat Genet 2021) |
 | Kidney-cortex cis-eQTL | GTEx v8 | https://gtexportal.org/home/datasets (GTEx Consortium, Science 2020) |
-| BMI positive-control GWAS | IEU OpenGWAS | ieu-a-974 |
+| BMI positive-control GWAS | IEU OpenGWAS | ukb-b-19953 |
 | CPTAC-CCRCC proteogenomics | LinkedOmics | https://www.linkedomics.org/data_download/CPTAC-CCRCC/ (110 tumours / 84 adjacent normals at protein level; 110 / 75 at RNA level; Vasaikar et al., NAR 2018) |
 
 ## Methods notes
