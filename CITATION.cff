@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the OSF archive."
-title: "PKD-RCC multi-layer integrative study: analysis code"
+title: "PKD-RCC germline and somatic multi-layer analyses (Germline exclusion and somatic convergence in ADPKD-associated renal cell carcinoma)"
 authors:
   - family-names: Jiang
     given-names: Qiyu
